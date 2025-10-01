@@ -1,0 +1,6 @@
+@SimulacaoIoT_HostAddress = http://localhost:5054
+
+GET {{SimulacaoIoT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
